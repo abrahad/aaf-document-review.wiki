@@ -13,8 +13,8 @@ The current version and all the previous versions are also listed in the Github 
 
 The AAF will announce the new release via the following channels
 
- Email notification: via new mailing list: idp-installer@aaf.edu.au
-AAF technical newsletter
+* Email notification
+* AAF technical newsletter
  
 
 ## Upgrading and Maintenance
