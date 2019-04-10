@@ -5,7 +5,7 @@ From time to time AAF will be upgrading the IdP3 installer. This is a basic guid
 
 ## New Release
 
-When a new version of the Shibboleth IdP become available, the AAF will be testing the new version and update the AAF installer. Once it is tested and reviewed it will be add to the AAF Github repository: https://github.com/ausaccessfed/shibboleth-idp-installer
+When a new version of the Shibboleth IdP become available, the AAF will be testing the new version and update the AAF installer. Once it is tested and reviewed it will be added to the AAF Github repository: http://ausaccessfed.github.io/shibboleth-idp-installer/
 
 The current version and all the previous versions are also listed in the Github site: http://ausaccessfed.github.io/shibboleth-idp-installer/about/release.html                                                                           
 
